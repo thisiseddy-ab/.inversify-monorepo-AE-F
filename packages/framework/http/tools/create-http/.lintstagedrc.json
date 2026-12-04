@@ -1,9 +1,0 @@
-{
-  "*.js": [
-    "oxfmt --write"
-  ],
-  "src/**/*.ts": [
-    "oxfmt --write",
-    "oxlint"
-  ]
-}

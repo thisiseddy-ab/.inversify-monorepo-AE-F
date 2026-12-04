@@ -1,5 +1,0 @@
-{
-  "*.{js,mts}": [
-    "oxfmt --write"
-  ]
-}

@@ -1,4 +1,0 @@
-{
-  "*.{css,html,js,mjs}": ["oxfmt --write"],
-  "*.{ts,tsx}": ["oxfmt --write", "oxlint"]
-}
